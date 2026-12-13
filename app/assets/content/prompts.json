@@ -1,0 +1,709 @@
+{
+ "version": 1,
+ "openers": [
+  {
+   "en": "Hey! I'm doing a little social exploration challenge. Can I ask you a random question?",
+   "ml": "ഹായ്! ഞാനൊരു ചെറിയ സോഷ്യൽ ചലഞ്ച് ചെയ്യുകയാണ്. ഒരു രസകരമായ ചോദ്യം ചോദിച്ചോട്ടെ?"
+  },
+  {
+   "en": "Sorry to bother you, you look like you'd know the good spots around here. Can I ask for a recommendation?",
+   "ml": "ശല്യപ്പെടുത്തുന്നതിൽ ക്ഷമിക്കണം, ഇവിടത്തെ നല്ല സ്ഥലങ്ങൾ നിങ്ങൾക്കറിയാമെന്ന് തോന്നുന്നു. ഒരു നിർദ്ദേശം ചോദിക്കാമോ?"
+  },
+  {
+   "en": "Hi! Quick question: I'm trying to discover something new about this area today.",
+   "ml": "ഹായ്! ഒരു ചെറിയ ചോദ്യം: ഇന്ന് ഈ സ്ഥലത്തെക്കുറിച്ച് പുതിയതെന്തെങ്കിലും അറിയാൻ ശ്രമിക്കുകയാണ് ഞാൻ."
+  },
+  {
+   "en": "That looks interesting! What is it?",
+   "ml": "അത് രസകരമായി തോന്നുന്നു! അതെന്താണ്?"
+  }
+ ],
+ "categories": [
+  {
+   "id": "meeting",
+   "name": {
+    "en": "Meeting someone new",
+    "ml": "പുതിയൊരാളെ പരിചയപ്പെടാൻ"
+   },
+   "prompts": [
+    {
+     "id": "meet1",
+     "difficulty": 1,
+     "question": {
+      "en": "How's your day going so far?",
+      "ml": "ഇന്നത്തെ ദിവസം എങ്ങനെ പോകുന്നു?"
+     },
+     "followUps": [
+      {
+       "en": "What's been the best part?"
+      },
+      {
+       "en": "Anything fun planned for later?"
+      }
+     ]
+    },
+    {
+     "id": "meet2",
+     "difficulty": 1,
+     "question": {
+      "en": "Are you from around here?",
+      "ml": "നിങ്ങൾ ഈ നാട്ടിൽ നിന്നാണോ?"
+     },
+     "followUps": [
+      {
+       "en": "What do you like most about it?"
+      },
+      {
+       "en": "What brought you here?"
+      }
+     ]
+    },
+    {
+     "id": "meet3",
+     "difficulty": 2,
+     "question": {
+      "en": "What's keeping you busy these days?",
+      "ml": "ഈയിടെ എന്തൊക്കെയാണ് തിരക്കുകൾ?"
+     },
+     "followUps": [
+      {
+       "en": "How did you get into that?"
+      },
+      {
+       "en": "Is it fun or more of a challenge?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "childhood",
+   "name": {
+    "en": "Childhood",
+    "ml": "കുട്ടിക്കാലം"
+   },
+   "prompts": [
+    {
+     "id": "child1",
+     "difficulty": 1,
+     "question": {
+      "en": "What was your favourite game as a kid?",
+      "ml": "കുട്ടിക്കാലത്ത് ഏറ്റവും ഇഷ്ടപ്പെട്ട കളി ഏതായിരുന്നു?"
+     },
+     "followUps": [
+      {
+       "en": "Who did you play it with?"
+      },
+      {
+       "en": "Do kids still play it today?"
+      }
+     ]
+    },
+    {
+     "id": "child2",
+     "difficulty": 2,
+     "question": {
+      "en": "What did you want to be when you grew up?",
+      "ml": "ചെറുപ്പത്തിൽ വലുതാകുമ്പോൾ ആരാകണമെന്നായിരുന്നു ആഗ്രഹം?"
+     },
+     "followUps": [
+      {
+       "en": "Is any of that still in you?"
+      },
+      {
+       "en": "What changed your mind?"
+      }
+     ]
+    },
+    {
+     "id": "child3",
+     "difficulty": 3,
+     "question": {
+      "en": "Is there a smell or taste that takes you straight back to childhood?",
+      "ml": "കുട്ടിക്കാലത്തേക്ക് തിരിച്ചുകൊണ്ടുപോകുന്ന ഒരു മണമോ രുചിയോ ഉണ്ടോ?"
+     },
+     "followUps": [
+      {
+       "en": "Where does it take you?"
+      },
+      {
+       "en": "Can you still find it today?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hobbies",
+   "name": {
+    "en": "Hobbies",
+    "ml": "ഹോബികൾ"
+   },
+   "prompts": [
+    {
+     "id": "hob1",
+     "difficulty": 1,
+     "question": {
+      "en": "What do you do for fun on a free afternoon?",
+      "ml": "ഒഴിവുള്ള ഒരു ഉച്ചയ്ക്ക് നിങ്ങൾ എന്താണ് ചെയ്യാറ്?"
+     },
+     "followUps": [
+      {
+       "en": "How did you get into it?"
+      },
+      {
+       "en": "What's the best part?"
+      }
+     ]
+    },
+    {
+     "id": "hob2",
+     "difficulty": 2,
+     "question": {
+      "en": "Is there a hobby you've always wanted to try?",
+      "ml": "എപ്പോഴും പരീക്ഷിക്കാൻ ആഗ്രഹിച്ച ഒരു ഹോബി ഉണ്ടോ?"
+     },
+     "followUps": [
+      {
+       "en": "What's stopping you?"
+      },
+      {
+       "en": "What would your first step be?"
+      }
+     ]
+    },
+    {
+     "id": "hob3",
+     "difficulty": 2,
+     "question": {
+      "en": "What's something you've gotten surprisingly good at?",
+      "ml": "അപ്രതീക്ഷിതമായി നിങ്ങൾ മിടുക്കരായ ഒരു കാര്യം ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "How long did that take?"
+      },
+      {
+       "en": "Any tips for a beginner?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "name": {
+    "en": "Music",
+    "ml": "സംഗീതം"
+   },
+   "prompts": [
+    {
+     "id": "mus1",
+     "difficulty": 1,
+     "question": {
+      "en": "What song have you had on repeat lately?",
+      "ml": "ഈയിടെ ആവർത്തിച്ച് കേൾക്കുന്ന പാട്ട് ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "What do you love about it?"
+      },
+      {
+       "en": "Any similar songs I should hear?"
+      }
+     ]
+    },
+    {
+     "id": "mus2",
+     "difficulty": 2,
+     "question": {
+      "en": "Do you play an instrument, or wish you did?",
+      "ml": "ഏതെങ്കിലും സംഗീതോപകരണം വായിക്കുമോ, അല്ലെങ്കിൽ പഠിക്കാൻ ആഗ്രഹമുണ്ടോ?"
+     },
+     "followUps": [
+      {
+       "en": "How did you start?"
+      },
+      {
+       "en": "Which one would you pick?"
+      }
+     ]
+    },
+    {
+     "id": "mus3",
+     "difficulty": 2,
+     "question": {
+      "en": "What's the best live performance you've ever seen?",
+      "ml": "നിങ്ങൾ കണ്ടതിൽ ഏറ്റവും നല്ല ലൈവ് പ്രകടനം ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "What made it so good?"
+      },
+      {
+       "en": "Who were you with?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": {
+    "en": "Food",
+    "ml": "ഭക്ഷണം"
+   },
+   "prompts": [
+    {
+     "id": "food1",
+     "difficulty": 1,
+     "question": {
+      "en": "What's the one dish someone visiting here must try?",
+      "ml": "ഇവിടെ വരുന്ന ഒരാൾ നിർബന്ധമായും കഴിക്കേണ്ട വിഭവം ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "Where's the best place for it?"
+      },
+      {
+       "en": "Can you make it yourself?"
+      }
+     ]
+    },
+    {
+     "id": "food2",
+     "difficulty": 2,
+     "question": {
+      "en": "Who makes the best food in your family?",
+      "ml": "നിങ്ങളുടെ വീട്ടിൽ ഏറ്റവും നന്നായി പാചകം ചെയ്യുന്നത് ആരാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "What's their signature dish?"
+      },
+      {
+       "en": "Have you learned it?"
+      }
+     ]
+    },
+    {
+     "id": "food3",
+     "difficulty": 2,
+     "question": {
+      "en": "Is there a food you hated as a kid but love now?",
+      "ml": "ചെറുപ്പത്തിൽ ഇഷ്ടമില്ലാതിരുന്ന, ഇപ്പോൾ ഇഷ്ടമുള്ള ഭക്ഷണം ഉണ്ടോ?"
+     },
+     "followUps": [
+      {
+       "en": "What changed?"
+      },
+      {
+       "en": "Any food you still can't stand?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "name": {
+    "en": "Travel",
+    "ml": "യാത്ര"
+   },
+   "prompts": [
+    {
+     "id": "trav1",
+     "difficulty": 1,
+     "question": {
+      "en": "What's the most beautiful place you've ever been?",
+      "ml": "നിങ്ങൾ പോയതിൽ ഏറ്റവും മനോഹരമായ സ്ഥലം ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "What made it special?"
+      },
+      {
+       "en": "Would you go back?"
+      }
+     ]
+    },
+    {
+     "id": "trav2",
+     "difficulty": 1,
+     "question": {
+      "en": "If you could go anywhere next month, where would it be?",
+      "ml": "അടുത്ത മാസം എവിടെ വേണമെങ്കിലും പോകാമെങ്കിൽ, എവിടെ പോകും?"
+     },
+     "followUps": [
+      {
+       "en": "What would you do first there?"
+      },
+      {
+       "en": "Who would you take?"
+      }
+     ]
+    },
+    {
+     "id": "trav3",
+     "difficulty": 3,
+     "question": {
+      "en": "What's a trip that didn't go to plan but made a great story?",
+      "ml": "പ്ലാൻ പോലെ നടക്കാതെ പോയെങ്കിലും നല്ലൊരു കഥയായി മാറിയ യാത്ര ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "How did you get out of it?"
+      },
+      {
+       "en": "Would you do it again?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": {
+    "en": "Science",
+    "ml": "ശാസ്ത്രം"
+   },
+   "prompts": [
+    {
+     "id": "sci1",
+     "difficulty": 2,
+     "question": {
+      "en": "Is there something in nature that still amazes you?",
+      "ml": "പ്രകൃതിയിൽ ഇപ്പോഴും നിങ്ങളെ അത്ഭുതപ്പെടുത്തുന്ന എന്തെങ്കിലും ഉണ്ടോ?"
+     },
+     "followUps": [
+      {
+       "en": "When did you first notice it?"
+      },
+      {
+       "en": "Do you know how it works?"
+      }
+     ]
+    },
+    {
+     "id": "sci2",
+     "difficulty": 3,
+     "question": {
+      "en": "If you could get the answer to one mystery, what would you ask?",
+      "ml": "ഒരു നിഗൂഢതയുടെ ഉത്തരം അറിയാൻ കഴിയുമെങ്കിൽ, ഏത് ചോദിക്കും?"
+     },
+     "followUps": [
+      {
+       "en": "What do you think the answer is?"
+      },
+      {
+       "en": "Why that one?"
+      }
+     ]
+    },
+    {
+     "id": "sci3",
+     "difficulty": 2,
+     "question": {
+      "en": "Which invention do you think changed everyday life the most?",
+      "ml": "ദൈനംദിന ജീവിതത്തെ ഏറ്റവും മാറ്റിമറിച്ച കണ്ടുപിടിത്തം ഏതാണെന്ന് തോന്നുന്നു?"
+     },
+     "followUps": [
+      {
+       "en": "Could you live without it?"
+      },
+      {
+       "en": "What will the next one be?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "books_movies",
+   "name": {
+    "en": "Books & movies",
+    "ml": "പുസ്തകങ്ങളും സിനിമകളും"
+   },
+   "prompts": [
+    {
+     "id": "bm1",
+     "difficulty": 1,
+     "question": {
+      "en": "Read or watched anything good lately?",
+      "ml": "ഈയിടെ നല്ലതെന്തെങ്കിലും വായിക്കുകയോ കാണുകയോ ചെയ്തോ?"
+     },
+     "followUps": [
+      {
+       "en": "What was it about?"
+      },
+      {
+       "en": "Would you recommend it?"
+      }
+     ]
+    },
+    {
+     "id": "bm2",
+     "difficulty": 1,
+     "question": {
+      "en": "What's a movie you could watch again and again?",
+      "ml": "എത്ര തവണ വേണമെങ്കിലും കാണാവുന്ന സിനിമ ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "What's your favourite scene?"
+      },
+      {
+       "en": "Who do you watch it with?"
+      }
+     ]
+    },
+    {
+     "id": "bm3",
+     "difficulty": 3,
+     "question": {
+      "en": "Is there a book that changed how you think?",
+      "ml": "നിങ്ങളുടെ ചിന്തയെ മാറ്റിയ ഒരു പുസ്തകം ഉണ്ടോ?"
+     },
+     "followUps": [
+      {
+       "en": "What changed?"
+      },
+      {
+       "en": "When did you read it?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "local_culture",
+   "name": {
+    "en": "Local culture",
+    "ml": "നാട്ടു സംസ്കാരം"
+   },
+   "prompts": [
+    {
+     "id": "loc1",
+     "difficulty": 1,
+     "question": {
+      "en": "What's the best festival around here?",
+      "ml": "ഇവിടത്തെ ഏറ്റവും നല്ല ഉത്സവം ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "What's your favourite part of it?"
+      },
+      {
+       "en": "When is it?"
+      }
+     ]
+    },
+    {
+     "id": "loc2",
+     "difficulty": 2,
+     "question": {
+      "en": "What's something about this place only locals know?",
+      "ml": "നാട്ടുകാർക്ക് മാത്രം അറിയാവുന്ന ഇവിടത്തെ ഒരു കാര്യം എന്താണ്?"
+     },
+     "followUps": [
+      {
+       "en": "How did you find out?"
+      },
+      {
+       "en": "Should more people know?"
+      }
+     ]
+    },
+    {
+     "id": "loc3",
+     "difficulty": 3,
+     "question": {
+      "en": "How has this neighbourhood changed since you first knew it?",
+      "ml": "നിങ്ങൾ ആദ്യം കണ്ടതിനു ശേഷം ഈ പ്രദേശം എങ്ങനെ മാറി?"
+     },
+     "followUps": [
+      {
+       "en": "What do you miss?"
+      },
+      {
+       "en": "What's better now?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "life",
+   "name": {
+    "en": "Life experiences",
+    "ml": "ജീവിതാനുഭവങ്ങൾ"
+   },
+   "prompts": [
+    {
+     "id": "life1",
+     "difficulty": 2,
+     "question": {
+      "en": "What's the best advice anyone ever gave you?",
+      "ml": "ആരെങ്കിലും തന്ന ഏറ്റവും നല്ല ഉപദേശം എന്താണ്?"
+     },
+     "followUps": [
+      {
+       "en": "Who gave it to you?"
+      },
+      {
+       "en": "Do you still follow it?"
+      }
+     ]
+    },
+    {
+     "id": "life2",
+     "difficulty": 1,
+     "question": {
+      "en": "What's something small that always makes your day better?",
+      "ml": "ദിവസം എപ്പോഴും നല്ലതാക്കുന്ന ചെറിയൊരു കാര്യം എന്താണ്?"
+     },
+     "followUps": [
+      {
+       "en": "When did you discover that?"
+      },
+      {
+       "en": "Did it help today?"
+      }
+     ]
+    },
+    {
+     "id": "life3",
+     "difficulty": 2,
+     "question": {
+      "en": "What's a skill you wish you'd learned earlier?",
+      "ml": "നേരത്തെ പഠിക്കേണ്ടിയിരുന്നു എന്ന് തോന്നുന്ന കഴിവ് ഏതാണ്?"
+     },
+     "followUps": [
+      {
+       "en": "Is it too late now?"
+      },
+      {
+       "en": "What's stopping you?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hypothetical",
+   "name": {
+    "en": "Fun hypotheticals",
+    "ml": "രസകരമായ സാങ്കൽപ്പിക ചോദ്യങ്ങൾ"
+   },
+   "prompts": [
+    {
+     "id": "hyp1",
+     "difficulty": 1,
+     "question": {
+      "en": "If you could learn any skill instantly, what would it be?",
+      "ml": "ഏത് കഴിവും നിമിഷനേരം കൊണ്ട് പഠിക്കാമെങ്കിൽ, ഏത് തിരഞ്ഞെടുക്കും?"
+     },
+     "followUps": [
+      {
+       "en": "What made you interested in that?"
+      },
+      {
+       "en": "Have you ever tried learning it?"
+      },
+      {
+       "en": "What's something you are currently learning?"
+      }
+     ]
+    },
+    {
+     "id": "hyp2",
+     "difficulty": 2,
+     "question": {
+      "en": "If you could have dinner with anyone from history, who would it be?",
+      "ml": "ചരിത്രത്തിലെ ആരോടെങ്കിലും ഒപ്പം അത്താഴം കഴിക്കാമെങ്കിൽ, ആരെ തിരഞ്ഞെടുക്കും?"
+     },
+     "followUps": [
+      {
+       "en": "What would you ask them?"
+      },
+      {
+       "en": "What would you cook?"
+      }
+     ]
+    },
+    {
+     "id": "hyp3",
+     "difficulty": 1,
+     "question": {
+      "en": "If you opened a small shop here, what would it sell?",
+      "ml": "ഇവിടെ ഒരു ചെറിയ കട തുടങ്ങിയാൽ, അവിടെ എന്ത് വിൽക്കും?"
+     },
+     "followUps": [
+      {
+       "en": "What would you call it?"
+      },
+      {
+       "en": "Who would your first customer be?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "rescue": {
+  "follow_up": [
+   {
+    "en": "What made you get into that?",
+    "ml": "അതിലേക്ക് എങ്ങനെയാണ് എത്തിയത്?"
+   },
+   {
+    "en": "How did that feel?",
+    "ml": "അത് എങ്ങനെ തോന്നി?"
+   },
+   {
+    "en": "What happened next?",
+    "ml": "പിന്നെ എന്ത് സംഭവിച്ചു?"
+   }
+  ],
+  "share": [
+   {
+    "en": "That reminds me of when I…",
+    "ml": "അത് എനിക്ക് ഒരു കാര്യം ഓർമ്മിപ്പിക്കുന്നു…"
+   },
+   {
+    "en": "I've always wanted to try that. I once…",
+    "ml": "അത് പരീക്ഷിക്കാൻ എനിക്കും ആഗ്രഹമുണ്ടായിരുന്നു. ഒരിക്കൽ ഞാൻ…"
+   }
+  ],
+  "change_subject": [
+   {
+    "en": "Totally random, but do you know a good place to eat around here?",
+    "ml": "ഒരു ചുമ്മാ ചോദ്യം: ഇവിടെ നല്ല ഭക്ഷണം കിട്ടുന്ന സ്ഥലം അറിയാമോ?"
+   },
+   {
+    "en": "Speaking of that, what are you up to this weekend?",
+    "ml": "അതുപറയുമ്പോൾ, ഈ വാരാന്ത്യം എന്താണ് പരിപാടി?"
+   }
+  ],
+  "ask_mentioned": [
+   {
+    "en": "You mentioned ___ earlier. Tell me more about that?",
+    "ml": "നേരത്തെ ___ എന്ന് പറഞ്ഞല്ലോ. അതിനെക്കുറിച്ച് കൂടുതൽ പറയാമോ?"
+   },
+   {
+    "en": "Wait, go back. How did ___ happen?",
+    "ml": "ഒന്ന് നിൽക്കൂ. ___ എങ്ങനെ സംഭവിച്ചു?"
+   }
+  ],
+  "end_politely": [
+   {
+    "en": "It was really nice talking to you. Thanks for sharing that!",
+    "ml": "നിങ്ങളോട് സംസാരിച്ചത് വളരെ സന്തോഷമായി. പങ്കുവെച്ചതിന് നന്ദി!"
+   },
+   {
+    "en": "I won't keep you any longer. Have a great day!",
+    "ml": "ഇനി കൂടുതൽ സമയം എടുക്കുന്നില്ല. നല്ലൊരു ദിവസം ആശംസിക്കുന്നു!"
+   }
+  ]
+ }
+}

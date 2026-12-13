@@ -1,0 +1,86 @@
+[
+ {
+  "id": "local_explorer",
+  "title": {
+   "en": "The Local Explorer",
+   "ml": "നാട്ടുപര്യവേക്ഷണം"
+  },
+  "description": {
+   "en": "Explore a public area together and discover three interesting places."
+  },
+  "minParticipants": 2,
+  "maxParticipants": 6,
+  "tasks": [
+   {
+    "title": {
+     "en": "Discover an interesting public place"
+    },
+    "scope": "group",
+    "target": 3
+   }
+  ]
+ },
+ {
+  "id": "story_collectors",
+  "title": {
+   "en": "The Story Collectors",
+   "ml": "കഥാശേഖരകർ"
+  },
+  "description": {
+   "en": "Each participant learns an interesting story from someone willing to share it."
+  },
+  "minParticipants": 2,
+  "maxParticipants": 8,
+  "tasks": [
+   {
+    "title": {
+     "en": "Learn an interesting story from someone happy to share"
+    },
+    "scope": "each",
+    "target": 1
+   }
+  ]
+ },
+ {
+  "id": "common_ground",
+  "title": {
+   "en": "The Common Ground Challenge",
+   "ml": "പൊതുവിടം ചലഞ്ച്"
+  },
+  "description": {
+   "en": "Discover three interests everyone in the group shares."
+  },
+  "minParticipants": 2,
+  "maxParticipants": 6,
+  "tasks": [
+   {
+    "title": {
+     "en": "Find an interest everyone shares"
+    },
+    "scope": "group",
+    "target": 3
+   }
+  ]
+ },
+ {
+  "id": "kindness_day",
+  "title": {
+   "en": "Community Kindness Day",
+   "ml": "സാമൂഹിക നന്മാദിനം"
+  },
+  "description": {
+   "en": "Everyone completes small acts of kindness around the community."
+  },
+  "minParticipants": 1,
+  "maxParticipants": 20,
+  "tasks": [
+   {
+    "title": {
+     "en": "Complete a small act of kindness"
+    },
+    "scope": "each",
+    "target": 2
+   }
+  ]
+ }
+]

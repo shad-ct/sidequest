@@ -1,0 +1,101 @@
+[
+ {
+  "id": "first_contact",
+  "icon": "👋",
+  "title": {
+   "en": "First Contact",
+   "ml": "ആദ്യ സമ്പർക്കം"
+  },
+  "description": {
+   "en": "Complete your first conversation mission."
+  }
+ },
+ {
+  "id": "curious_mind",
+  "icon": "🧠",
+  "title": {
+   "en": "Curious Mind",
+   "ml": "ജിജ്ഞാസു"
+  },
+  "description": {
+   "en": "Collect ten different experiences."
+  }
+ },
+ {
+  "id": "local_explorer",
+  "icon": "🧭",
+  "title": {
+   "en": "Local Explorer",
+   "ml": "പ്രാദേശിക പര്യവേക്ഷണം"
+  },
+  "description": {
+   "en": "Discover five public places."
+  }
+ },
+ {
+  "id": "story_collector",
+  "icon": "📜",
+  "title": {
+   "en": "Story Collector",
+   "ml": "കഥാശേഖരം"
+  },
+  "description": {
+   "en": "Hear five interesting stories."
+  }
+ },
+ {
+  "id": "brave_beginning",
+  "icon": "🛡️",
+  "title": {
+   "en": "Brave Beginning",
+   "ml": "ധീരമായ തുടക്കം"
+  },
+  "description": {
+   "en": "Complete a challenging social courage mission."
+  }
+ },
+ {
+  "id": "community_spirit",
+  "icon": "🤝",
+  "title": {
+   "en": "Community Spirit",
+   "ml": "സമൂഹമനസ്സ്"
+  },
+  "description": {
+   "en": "Complete a group adventure."
+  }
+ },
+ {
+  "id": "kind_soul",
+  "icon": "💛",
+  "title": {
+   "en": "Kind Soul",
+   "ml": "നല്ല മനസ്സ്"
+  },
+  "description": {
+   "en": "Complete five kindness missions."
+  }
+ },
+ {
+  "id": "seven_sunrises",
+  "icon": "🌅",
+  "title": {
+   "en": "Seven Sunrises",
+   "ml": "ഏഴ് പുലരികൾ"
+  },
+  "description": {
+   "en": "Go on adventures on seven different days. Breaks never reset this."
+  }
+ },
+ {
+  "id": "seasoned",
+  "icon": "⭐",
+  "title": {
+   "en": "Seasoned Adventurer",
+   "ml": "അനുഭവസമ്പത്ത്"
+  },
+  "description": {
+   "en": "Reach level 5."
+  }
+ }
+]

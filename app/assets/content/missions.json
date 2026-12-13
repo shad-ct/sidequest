@@ -1,0 +1,2870 @@
+{
+ "version": 1,
+ "pack": {
+  "id": "core",
+  "name": {
+   "en": "Core adventures",
+   "ml": "പ്രധാന സാഹസങ്ങൾ"
+  },
+  "description": {
+   "en": "The full starter library, bundled for offline play."
+  },
+  "version": 1
+ },
+ "categories": [
+  {
+   "id": "conversation",
+   "name": {
+    "en": "Conversation",
+    "ml": "സംഭാഷണം"
+   },
+   "icon": "chat"
+  },
+  {
+   "id": "observation",
+   "name": {
+    "en": "Observation",
+    "ml": "നിരീക്ഷണം"
+   },
+   "icon": "eye"
+  },
+  {
+   "id": "kindness",
+   "name": {
+    "en": "Kindness",
+    "ml": "നന്മ"
+   },
+   "icon": "heart"
+  },
+  {
+   "id": "curiosity",
+   "name": {
+    "en": "Curiosity",
+    "ml": "ജിജ്ഞാസ"
+   },
+   "icon": "bulb"
+  },
+  {
+   "id": "courage",
+   "name": {
+    "en": "Social courage",
+    "ml": "സാമൂഹിക ധൈര്യം"
+   },
+   "icon": "shield"
+  }
+ ],
+ "missions": [
+  {
+   "id": "c01",
+   "category": "conversation",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Favourite local food",
+    "ml": "പ്രിയപ്പെട്ട നാടൻ ഭക്ഷണം"
+   },
+   "description": {
+    "en": "Ask someone what their favourite local dish is and where to find the best version of it."
+   },
+   "experience": {
+    "key": "got_a_local_food_recommendation",
+    "en": "Got a local food recommendation"
+   },
+   "tags": [
+    "food"
+   ],
+   "prompts": [
+    {
+     "en": "What's the one dish visitors must try here?"
+    },
+    {
+     "en": "Where's the best place to get it?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c02",
+   "category": "conversation",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Recommend me a book",
+    "ml": "ഒരു പുസ്തകം നിർദ്ദേശിക്കാമോ?"
+   },
+   "description": {
+    "en": "Ask someone to recommend a book they genuinely loved, and why."
+   },
+   "experience": {
+    "key": "got_a_book_recommendation",
+    "en": "Got a book recommendation"
+   },
+   "tags": [
+    "books"
+   ],
+   "prompts": [
+    {
+     "en": "Read anything good lately?"
+    },
+    {
+     "en": "What did you love about it?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c03",
+   "category": "conversation",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Childhood games",
+    "ml": "കുട്ടിക്കാലത്തെ കളി"
+   },
+   "description": {
+    "en": "Find out someone's favourite game from when they were a kid."
+   },
+   "experience": {
+    "key": "heard_about_a_childhood_game",
+    "en": "Heard about a childhood game"
+   },
+   "tags": [
+    "childhood",
+    "story"
+   ],
+   "prompts": [
+    {
+     "en": "What was your favourite game as a kid?"
+    },
+    {
+     "en": "Do kids still play it?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c04",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "The skill I wish I'd learned",
+    "ml": "നേരത്തെ പഠിക്കേണ്ടിയിരുന്ന കഴിവ്"
+   },
+   "description": {
+    "en": "Ask someone which skill they wish they had learned earlier in life."
+   },
+   "experience": {
+    "key": "learned_what_skill_someone_wished_they_had",
+    "en": "Learned what skill someone wished they had"
+   },
+   "tags": [
+    "life"
+   ],
+   "prompts": [
+    {
+     "en": "Is it too late to start now?"
+    },
+    {
+     "en": "What got you thinking about it?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c05",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Meet a polyglot",
+    "ml": "പല ഭാഷകൾ സംസാരിക്കുന്നയാൾ"
+   },
+   "description": {
+    "en": "Find someone who speaks more than two languages and ask how they learned them."
+   },
+   "experience": {
+    "key": "met_a_multilingual_person",
+    "en": "Met a multilingual person"
+   },
+   "tags": [
+    "language"
+   ],
+   "prompts": [
+    {
+     "en": "Which language was hardest?"
+    },
+    {
+     "en": "Do you dream in a particular language?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c06",
+   "category": "conversation",
+   "difficulty": 3,
+   "minutes": 25,
+   "xp": 70,
+   "comfortLevel": 4,
+   "title": {
+    "en": "How has this town changed?",
+    "ml": "നാട് എങ്ങനെ മാറി?"
+   },
+   "description": {
+    "en": "Ask an older person who seems happy to chat how your town has changed over the years."
+   },
+   "experience": {
+    "key": "heard_how_the_town_has_changed",
+    "en": "Heard how the town has changed"
+   },
+   "tags": [
+    "story",
+    "history"
+   ],
+   "prompts": [
+    {
+     "en": "What do you miss most from back then?"
+    },
+    {
+     "en": "What changed for the better?"
+    }
+   ],
+   "safety": {
+    "en": "Choose someone who looks relaxed and has time. Be patient and respectful of their time."
+   }
+  },
+  {
+   "id": "c07",
+   "category": "conversation",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "On repeat",
+    "ml": "ഇപ്പോഴത്തെ ഇഷ്ടഗാനം"
+   },
+   "description": {
+    "en": "Ask someone what song they've been listening to on repeat lately."
+   },
+   "experience": {
+    "key": "discovered_someone_s_favourite_song",
+    "en": "Discovered someone's favourite song"
+   },
+   "tags": [
+    "music"
+   ],
+   "prompts": [
+    {
+     "en": "What do you love about it?"
+    },
+    {
+     "en": "Any similar songs I should hear?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c08",
+   "category": "conversation",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Best chai around",
+    "ml": "ഇവിടെ ഏറ്റവും നല്ല ചായ"
+   },
+   "description": {
+    "en": "Ask a shopkeeper or neighbour where to find the best tea or coffee nearby."
+   },
+   "experience": {
+    "key": "found_the_best_local_chai",
+    "en": "Found the best local chai"
+   },
+   "tags": [
+    "food",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c09",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "A local's secret spot",
+    "ml": "കാണേണ്ട ഒരു സ്ഥലം"
+   },
+   "description": {
+    "en": "Ask someone for a nearby place locals love but visitors usually miss."
+   },
+   "experience": {
+    "key": "learned_a_local_secret_spot",
+    "en": "Learned a local secret spot"
+   },
+   "tags": [
+    "place",
+    "explore"
+   ],
+   "prompts": [
+    {
+     "en": "What makes it special?"
+    },
+    {
+     "en": "When is the best time to go?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c10",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Best advice ever",
+    "ml": "കിട്ടിയ ഏറ്റവും നല്ല ഉപദേശം"
+   },
+   "description": {
+    "en": "Ask someone about the best piece of advice they've ever received."
+   },
+   "experience": {
+    "key": "heard_someone_s_best_advice",
+    "en": "Heard someone's best advice"
+   },
+   "tags": [
+    "story",
+    "life"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c11",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Unusual hobby hunt",
+    "ml": "വ്യത്യസ്തമായ ഹോബി"
+   },
+   "description": {
+    "en": "Find someone with an unusual hobby and learn what draws them to it."
+   },
+   "experience": {
+    "key": "met_someone_with_an_unusual_hobby",
+    "en": "Met someone with an unusual hobby"
+   },
+   "tags": [
+    "hobbies"
+   ],
+   "prompts": [
+    {
+     "en": "How did you get started?"
+    },
+    {
+     "en": "What's the hardest part?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c12",
+   "category": "conversation",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Weekend plans",
+    "ml": "വാരാന്ത്യ പദ്ധതികൾ"
+   },
+   "description": {
+    "en": "Ask someone what they're looking forward to this weekend."
+   },
+   "experience": {
+    "key": "swapped_weekend_plans",
+    "en": "Swapped weekend plans"
+   },
+   "tags": [
+    "small_talk"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c13",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "A small recent win",
+    "ml": "അടുത്തിടെയുള്ള ഒരു ചെറിയ വിജയം"
+   },
+   "description": {
+    "en": "Ask someone about a small win they had recently, and celebrate it with them."
+   },
+   "experience": {
+    "key": "celebrated_someone_s_small_win",
+    "en": "Celebrated someone's small win"
+   },
+   "tags": [
+    "life"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c14",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "The film that stuck",
+    "ml": "സ്വാധീനിച്ച സിനിമ"
+   },
+   "description": {
+    "en": "Ask someone about a movie that stayed with them long after watching it."
+   },
+   "experience": {
+    "key": "got_a_movie_recommendation",
+    "en": "Got a movie recommendation"
+   },
+   "tags": [
+    "movies"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c15",
+   "category": "conversation",
+   "difficulty": 3,
+   "minutes": 20,
+   "xp": 70,
+   "comfortLevel": 4,
+   "title": {
+    "en": "A story about this street",
+    "ml": "ഈ തെരുവിനെക്കുറിച്ചൊരു കഥ"
+   },
+   "description": {
+    "en": "Ask someone who works nearby for a story about this street or building."
+   },
+   "experience": {
+    "key": "heard_a_story_about_a_local_street",
+    "en": "Heard a story about a local street"
+   },
+   "tags": [
+    "story",
+    "history",
+    "place"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Ask only when they're not busy with customers."
+   }
+  },
+  {
+   "id": "c16",
+   "category": "conversation",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Bakery pick",
+    "ml": "ഒരു പലഹാരം നിർദ്ദേശിക്കൂ"
+   },
+   "description": {
+    "en": "Ask the staff at a bakery or snack shop what their personal favourite item is."
+   },
+   "experience": {
+    "key": "tried_a_staff_recommended_snack",
+    "en": "Tried a staff-recommended snack"
+   },
+   "tags": [
+    "food"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c17",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Dream destination",
+    "ml": "സ്വപ്ന യാത്ര"
+   },
+   "description": {
+    "en": "Ask someone where they would travel if they could go anywhere tomorrow."
+   },
+   "experience": {
+    "key": "learned_about_someone_s_dream_trip",
+    "en": "Learned about someone's dream trip"
+   },
+   "tags": [
+    "travel"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c18",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "What are you learning?",
+    "ml": "ഇപ്പോൾ പഠിക്കുന്നത്"
+   },
+   "description": {
+    "en": "Ask someone what they're currently learning or getting better at."
+   },
+   "experience": {
+    "key": "learned_what_someone_is_learning",
+    "en": "Learned what someone is learning"
+   },
+   "tags": [
+    "learning"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c19",
+   "category": "conversation",
+   "difficulty": 3,
+   "minutes": 20,
+   "xp": 70,
+   "comfortLevel": 4,
+   "title": {
+    "en": "Five minutes of music",
+    "ml": "സംഗീതത്തെക്കുറിച്ച് അഞ്ച് മിനിറ്റ്"
+   },
+   "description": {
+    "en": "Have a five-minute conversation about music with someone new."
+   },
+   "experience": {
+    "key": "talked_music_with_a_stranger",
+    "en": "Talked music with a stranger"
+   },
+   "tags": [
+    "music"
+   ],
+   "prompts": [
+    {
+     "en": "Do you play anything?"
+    },
+    {
+     "en": "Best concert you've been to?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "c20",
+   "category": "conversation",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Festival memories",
+    "ml": "ഉത്സവ ഓർമ്മകൾ"
+   },
+   "description": {
+    "en": "Ask someone about their favourite festival memory."
+   },
+   "experience": {
+    "key": "heard_a_festival_memory",
+    "en": "Heard a festival memory"
+   },
+   "tags": [
+    "story",
+    "culture"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c21",
+   "category": "conversation",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Weather small talk",
+    "ml": "കാലാവസ്ഥയെക്കുറിച്ചൊരു സംസാരം"
+   },
+   "description": {
+    "en": "Start with the weather, then ask how their day is going."
+   },
+   "experience": {
+    "key": "made_friendly_small_talk",
+    "en": "Made friendly small talk"
+   },
+   "tags": [
+    "small_talk"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "c22",
+   "category": "conversation",
+   "difficulty": 3,
+   "minutes": 20,
+   "xp": 70,
+   "comfortLevel": 4,
+   "title": {
+    "en": "A lesson from work",
+    "ml": "ജോലിയിൽ നിന്നുള്ള പാഠം"
+   },
+   "description": {
+    "en": "Ask someone what their work has taught them about people or life."
+   },
+   "experience": {
+    "key": "heard_a_life_lesson_from_someone_s_work",
+    "en": "Heard a life lesson from someone's work"
+   },
+   "tags": [
+    "story",
+    "life",
+    "work"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o01",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 20,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "The unexplored street",
+    "ml": "പുതിയൊരു തെരുവ്"
+   },
+   "description": {
+    "en": "Walk down a street near you that you've never explored."
+   },
+   "experience": {
+    "key": "explored_an_unfamiliar_street",
+    "en": "Explored an unfamiliar street"
+   },
+   "tags": [
+    "explore"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o02",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Architectural detail",
+    "ml": "കെട്ടിടത്തിലെ ഒരു വിശേഷം"
+   },
+   "description": {
+    "en": "Find an interesting architectural detail you've walked past before without noticing."
+   },
+   "experience": {
+    "key": "noticed_a_hidden_architectural_detail",
+    "en": "Noticed a hidden architectural detail"
+   },
+   "tags": [
+    "explore"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o03",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 30,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Visit a library",
+    "ml": "ഒരു ലൈബ്രറി സന്ദർശിക്കൂ"
+   },
+   "description": {
+    "en": "Visit a local library and find a section you've never browsed."
+   },
+   "experience": {
+    "key": "visited_a_local_library",
+    "en": "Visited a local library"
+   },
+   "tags": [
+    "place",
+    "explore",
+    "books"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o04",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 20,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Public art",
+    "ml": "പൊതു കലാസൃഷ്ടി"
+   },
+   "description": {
+    "en": "Find a mural, statue or public art installation."
+   },
+   "experience": {
+    "key": "found_public_art",
+    "en": "Found public art"
+   },
+   "tags": [
+    "place",
+    "explore",
+    "art"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o05",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 20,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "A peaceful place",
+    "ml": "ശാന്തമായ ഒരിടം"
+   },
+   "description": {
+    "en": "Discover a peaceful public place and spend five minutes there, phone away."
+   },
+   "experience": {
+    "key": "found_a_peaceful_public_place",
+    "en": "Found a peaceful public place"
+   },
+   "tags": [
+    "place",
+    "explore",
+    "calm"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o06",
+   "category": "observation",
+   "difficulty": 2,
+   "minutes": 20,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "The decades-old shop",
+    "ml": "പഴക്കമുള്ള ഒരു കട"
+   },
+   "description": {
+    "en": "Find a shop that has been around for decades."
+   },
+   "experience": {
+    "key": "found_a_decades_old_shop",
+    "en": "Found a decades-old shop"
+   },
+   "tags": [
+    "place",
+    "history",
+    "explore"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o07",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 30,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Sunset spot",
+    "ml": "സൂര്യാസ്തമയം കാണാൻ ഒരിടം"
+   },
+   "description": {
+    "en": "Find a public spot with a good view of the sunset."
+   },
+   "experience": {
+    "key": "watched_a_sunset_from_a_new_spot",
+    "en": "Watched a sunset from a new spot"
+   },
+   "tags": [
+    "place",
+    "explore",
+    "calm"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Stay in public, well-lit areas after dark."
+   }
+  },
+  {
+   "id": "o08",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Five sounds",
+    "ml": "അഞ്ച് ശബ്ദങ്ങൾ"
+   },
+   "description": {
+    "en": "Stand still for two minutes and notice five different sounds around you."
+   },
+   "experience": {
+    "key": "practised_mindful_listening",
+    "en": "Practised mindful listening"
+   },
+   "tags": [
+    "calm"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o09",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 20,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "The old tree",
+    "ml": "പഴയൊരു മരം"
+   },
+   "description": {
+    "en": "Find the oldest-looking tree in your neighbourhood."
+   },
+   "experience": {
+    "key": "found_an_old_tree",
+    "en": "Found an old tree"
+   },
+   "tags": [
+    "nature",
+    "explore"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o10",
+   "category": "observation",
+   "difficulty": 2,
+   "minutes": 20,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Hand-painted signs",
+    "ml": "കൈകൊണ്ടെഴുതിയ ബോർഡ്"
+   },
+   "description": {
+    "en": "Find three hand-painted shop signs."
+   },
+   "experience": {
+    "key": "spotted_hand_painted_signs",
+    "en": "Spotted hand-painted signs"
+   },
+   "tags": [
+    "art",
+    "explore"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o11",
+   "category": "observation",
+   "difficulty": 2,
+   "minutes": 30,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Market wander",
+    "ml": "ചന്തയിലൂടെ ഒരു നടത്തം"
+   },
+   "description": {
+    "en": "Wander through a local market and find something you've never seen before."
+   },
+   "experience": {
+    "key": "explored_a_local_market",
+    "en": "Explored a local market"
+   },
+   "tags": [
+    "place",
+    "explore",
+    "food"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o12",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "The notice board",
+    "ml": "നോട്ടീസ് ബോർഡ്"
+   },
+   "description": {
+    "en": "Find a community notice board and read about one upcoming event."
+   },
+   "experience": {
+    "key": "discovered_a_community_event",
+    "en": "Discovered a community event"
+   },
+   "tags": [
+    "community"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o13",
+   "category": "observation",
+   "difficulty": 2,
+   "minutes": 30,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Heritage building",
+    "ml": "പൈതൃക കെട്ടിടം"
+   },
+   "description": {
+    "en": "Find a heritage building and learn one fact about its history."
+   },
+   "experience": {
+    "key": "learned_about_a_heritage_building",
+    "en": "Learned about a heritage building"
+   },
+   "tags": [
+    "place",
+    "history",
+    "explore"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o14",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 15,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Colour hunt",
+    "ml": "നിറം തേടി"
+   },
+   "description": {
+    "en": "Spot five things of the same colour on a short walk."
+   },
+   "experience": {
+    "key": "went_on_a_colour_hunt",
+    "en": "Went on a colour hunt"
+   },
+   "tags": [
+    "calm"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o15",
+   "category": "observation",
+   "difficulty": 2,
+   "minutes": 20,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "A new way home",
+    "ml": "വീട്ടിലേക്കൊരു പുതിയ വഴി"
+   },
+   "description": {
+    "en": "Take a different route home than usual."
+   },
+   "experience": {
+    "key": "took_a_new_route_home",
+    "en": "Took a new route home"
+   },
+   "tags": [
+    "explore"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Choose busy, well-lit routes."
+   }
+  },
+  {
+   "id": "o16",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 15,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Bird watch",
+    "ml": "പക്ഷി നിരീക്ഷണം"
+   },
+   "description": {
+    "en": "Spot a bird and find out what species it is."
+   },
+   "experience": {
+    "key": "identified_a_local_bird",
+    "en": "Identified a local bird"
+   },
+   "tags": [
+    "nature"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o17",
+   "category": "observation",
+   "difficulty": 2,
+   "minutes": 45,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "One stop further",
+    "ml": "ബസ് യാത്ര സാഹസം"
+   },
+   "description": {
+    "en": "Take the bus or metro one stop further than usual and explore."
+   },
+   "experience": {
+    "key": "explored_one_stop_further",
+    "en": "Explored one stop further"
+   },
+   "tags": [
+    "explore",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o18",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Ten minutes on a bench",
+    "ml": "പാർക്കിൽ പത്ത് മിനിറ്റ്"
+   },
+   "description": {
+    "en": "Sit on a park bench for ten minutes with your phone in your pocket."
+   },
+   "experience": {
+    "key": "took_a_phone_free_pause",
+    "en": "Took a phone-free pause"
+   },
+   "tags": [
+    "calm",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o19",
+   "category": "observation",
+   "difficulty": 2,
+   "minutes": 20,
+   "xp": 40,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Street food adventure",
+    "ml": "തെരുവ് ഭക്ഷണം"
+   },
+   "description": {
+    "en": "Try something new from a street food stall."
+   },
+   "experience": {
+    "key": "tried_a_new_street_food",
+    "en": "Tried a new street food"
+   },
+   "tags": [
+    "food"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o20",
+   "category": "observation",
+   "difficulty": 2,
+   "minutes": 60,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Museum visit",
+    "ml": "മ്യൂസിയം സന്ദർശനം"
+   },
+   "description": {
+    "en": "Visit a museum or gallery and find one exhibit that surprises you."
+   },
+   "experience": {
+    "key": "visited_a_museum",
+    "en": "Visited a museum"
+   },
+   "tags": [
+    "place",
+    "explore",
+    "history"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "o21",
+   "category": "observation",
+   "difficulty": 1,
+   "minutes": 30,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Find the water",
+    "ml": "ഒരു കുളം അല്ലെങ്കിൽ പുഴ"
+   },
+   "description": {
+    "en": "Find a pond, lake, river or canal near you."
+   },
+   "experience": {
+    "key": "found_a_local_waterway",
+    "en": "Found a local waterway"
+   },
+   "tags": [
+    "nature",
+    "explore",
+    "place"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Keep a safe distance from the water's edge."
+   }
+  },
+  {
+   "id": "o22",
+   "category": "observation",
+   "difficulty": 3,
+   "minutes": 60,
+   "xp": 70,
+   "comfortLevel": 1,
+   "title": {
+    "en": "A whole new neighbourhood",
+    "ml": "പുതിയൊരു പ്രദേശം"
+   },
+   "description": {
+    "en": "Spend an hour exploring a neighbourhood you've never been to."
+   },
+   "experience": {
+    "key": "explored_an_unfamiliar_neighbourhood",
+    "en": "Explored an unfamiliar neighbourhood"
+   },
+   "tags": [
+    "explore",
+    "place"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Go during the day and stay in busy public areas. Let someone know where you're going."
+   }
+  },
+  {
+   "id": "k01",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "A genuine compliment",
+    "ml": "ആത്മാർത്ഥമായ ഒരു അഭിനന്ദനം"
+   },
+   "description": {
+    "en": "Give someone a genuine compliment about something they chose or made, like their work or style."
+   },
+   "experience": {
+    "key": "gave_a_genuine_compliment",
+    "en": "Gave a genuine compliment"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Compliment choices and effort, not bodies or appearance."
+   }
+  },
+  {
+   "id": "k02",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Thank a community worker",
+    "ml": "ഒരു സേവകന് നന്ദി"
+   },
+   "description": {
+    "en": "Thank someone who keeps your community running: a cleaner, conductor, guard or postal worker."
+   },
+   "experience": {
+    "key": "thanked_a_community_worker",
+    "en": "Thanked a community worker"
+   },
+   "tags": [
+    "kind",
+    "community"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k03",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 15,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Support a local business",
+    "ml": "നാട്ടിലെ കടയെ പിന്തുണയ്ക്കൂ"
+   },
+   "description": {
+    "en": "Buy something from a small local business instead of a big chain."
+   },
+   "experience": {
+    "key": "supported_a_local_business",
+    "en": "Supported a local business"
+   },
+   "tags": [
+    "kind",
+    "community"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k04",
+   "category": "kindness",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 2,
+   "title": {
+    "en": "A small helping hand",
+    "ml": "ചെറിയൊരു സഹായം"
+   },
+   "description": {
+    "en": "Help someone with a small, appropriate task, like holding a door or giving directions."
+   },
+   "experience": {
+    "key": "helped_someone_with_a_small_task",
+    "en": "Helped someone with a small task"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Offer help, don't insist. Respect a 'no thanks'."
+   }
+  },
+  {
+   "id": "k05",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Anonymous kindness",
+    "ml": "പേരറിയാത്ത നന്മ"
+   },
+   "description": {
+    "en": "Do something kind without anyone knowing it was you."
+   },
+   "experience": {
+    "key": "did_an_anonymous_good_deed",
+    "en": "Did an anonymous good deed"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k06",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "A thoughtful review",
+    "ml": "നല്ലൊരു റിവ്യൂ"
+   },
+   "description": {
+    "en": "Leave a thoughtful review for a small business you like."
+   },
+   "experience": {
+    "key": "left_a_thoughtful_review",
+    "en": "Left a thoughtful review"
+   },
+   "tags": [
+    "kind",
+    "community"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k07",
+   "category": "kindness",
+   "difficulty": 2,
+   "minutes": 5,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Learn their name",
+    "ml": "പേര് ചോദിച്ചറിയൂ"
+   },
+   "description": {
+    "en": "Learn the name of someone you see often, like a shopkeeper or guard, and use it next time."
+   },
+   "experience": {
+    "key": "learned_a_familiar_face_s_name",
+    "en": "Learned a familiar face's name"
+   },
+   "tags": [
+    "kind",
+    "community"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k08",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Thank the cook",
+    "ml": "പാചകക്കാരന് നന്ദി"
+   },
+   "description": {
+    "en": "Tell the person who cooked your meal what you enjoyed about it."
+   },
+   "experience": {
+    "key": "thanked_a_cook",
+    "en": "Thanked a cook"
+   },
+   "tags": [
+    "kind",
+    "food"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k09",
+   "category": "kindness",
+   "difficulty": 2,
+   "minutes": 20,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Leave it cleaner",
+    "ml": "മാലിന്യം നീക്കൂ"
+   },
+   "description": {
+    "en": "Pick up ten pieces of litter in a public place."
+   },
+   "experience": {
+    "key": "cleaned_up_a_public_place",
+    "en": "Cleaned up a public place"
+   },
+   "tags": [
+    "kind",
+    "community"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Use gloves or a bag. Avoid sharp objects and busy roads."
+   }
+  },
+  {
+   "id": "k10",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Directions hero",
+    "ml": "വഴി പറഞ്ഞുകൊടുക്കൂ"
+   },
+   "description": {
+    "en": "If someone looks lost, offer to help with directions."
+   },
+   "experience": {
+    "key": "helped_someone_find_their_way",
+    "en": "Helped someone find their way"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k11",
+   "category": "kindness",
+   "difficulty": 2,
+   "minutes": 20,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Donate a book",
+    "ml": "പുസ്തകം സംഭാവന ചെയ്യൂ"
+   },
+   "description": {
+    "en": "Donate a book you loved to a library, free shelf or someone who'd enjoy it."
+   },
+   "experience": {
+    "key": "donated_a_book",
+    "en": "Donated a book"
+   },
+   "tags": [
+    "kind",
+    "books"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k12",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Smile and greet",
+    "ml": "പുഞ്ചിരിയോടെ ഒരു ആശംസ"
+   },
+   "description": {
+    "en": "Greet the staff warmly wherever you shop today."
+   },
+   "experience": {
+    "key": "brightened_someone_s_shift",
+    "en": "Brightened someone's shift"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k13",
+   "category": "kindness",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Tell the manager",
+    "ml": "മാനേജരോട് നല്ല വാക്ക്"
+   },
+   "description": {
+    "en": "Tell a manager how helpful one of their staff members was."
+   },
+   "experience": {
+    "key": "praised_someone_to_their_manager",
+    "en": "Praised someone to their manager"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k14",
+   "category": "kindness",
+   "difficulty": 3,
+   "minutes": 60,
+   "xp": 70,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Volunteer for an hour",
+    "ml": "ഒരു മണിക്കൂർ സന്നദ്ധസേവനം"
+   },
+   "description": {
+    "en": "Volunteer for an hour with a local community organisation."
+   },
+   "experience": {
+    "key": "volunteered_locally",
+    "en": "Volunteered locally"
+   },
+   "tags": [
+    "kind",
+    "community",
+    "group"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k15",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Offer your seat",
+    "ml": "സീറ്റ് ഒഴിഞ്ഞുകൊടുക്കൂ"
+   },
+   "description": {
+    "en": "Offer your seat on public transport to someone who needs it more."
+   },
+   "experience": {
+    "key": "offered_my_seat",
+    "en": "Offered my seat"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k16",
+   "category": "kindness",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 2,
+   "title": {
+    "en": "A thank-you note",
+    "ml": "നന്ദിക്കുറിപ്പ്"
+   },
+   "description": {
+    "en": "Write a short thank-you note to someone in your community."
+   },
+   "experience": {
+    "key": "wrote_a_thank_you_note",
+    "en": "Wrote a thank-you note"
+   },
+   "tags": [
+    "kind",
+    "community"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k17",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Street vendor support",
+    "ml": "തെരുവ് കച്ചവടക്കാരനിൽ നിന്ന് വാങ്ങൂ"
+   },
+   "description": {
+    "en": "Buy something from a street vendor and thank them."
+   },
+   "experience": {
+    "key": "supported_a_street_vendor",
+    "en": "Supported a street vendor"
+   },
+   "tags": [
+    "kind",
+    "community",
+    "food"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k18",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Better than you found it",
+    "ml": "വന്നതിലും വൃത്തിയായി"
+   },
+   "description": {
+    "en": "Leave a public table or bench cleaner than you found it."
+   },
+   "experience": {
+    "key": "left_a_space_better_than_i_found_it",
+    "en": "Left a space better than I found it"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k19",
+   "category": "kindness",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Share a tip",
+    "ml": "ചെറിയൊരു കാര്യം പഠിപ്പിക്കൂ"
+   },
+   "description": {
+    "en": "If someone asks for help, share a useful tip or skill."
+   },
+   "experience": {
+    "key": "taught_someone_something_small",
+    "en": "Taught someone something small"
+   },
+   "tags": [
+    "kind",
+    "learning"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k20",
+   "category": "kindness",
+   "difficulty": 3,
+   "minutes": 120,
+   "xp": 70,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Kindness day",
+    "ml": "നന്മയുടെ ദിവസം"
+   },
+   "description": {
+    "en": "Complete three small acts of kindness in a single day."
+   },
+   "experience": {
+    "key": "had_a_full_kindness_day",
+    "en": "Had a full kindness day"
+   },
+   "tags": [
+    "kind"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k21",
+   "category": "kindness",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Appreciate a performer",
+    "ml": "കലാകാരനെ അഭിനന്ദിക്കൂ"
+   },
+   "description": {
+    "en": "Tell a street performer or local artist what you enjoyed about their work."
+   },
+   "experience": {
+    "key": "appreciated_a_local_artist",
+    "en": "Appreciated a local artist"
+   },
+   "tags": [
+    "kind",
+    "art",
+    "music"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "k22",
+   "category": "kindness",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Check on a neighbour",
+    "ml": "അയൽക്കാരനെ അന്വേഷിക്കൂ"
+   },
+   "description": {
+    "en": "Check in on a neighbour you haven't spoken to in a while."
+   },
+   "experience": {
+    "key": "checked_in_on_a_neighbour",
+    "en": "Checked in on a neighbour"
+   },
+   "tags": [
+    "kind",
+    "community"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q01",
+   "category": "curiosity",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "A new word",
+    "ml": "പുതിയൊരു വാക്ക്"
+   },
+   "description": {
+    "en": "Learn a new word or phrase from someone, in another language or local slang."
+   },
+   "experience": {
+    "key": "learned_a_new_phrase",
+    "en": "Learned a new phrase"
+   },
+   "tags": [
+    "language"
+   ],
+   "prompts": [
+    {
+     "en": "How do you say 'thank you' in your language?"
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "q02",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Unusual profession",
+    "ml": "അസാധാരണമായ തൊഴിൽ"
+   },
+   "description": {
+    "en": "Meet someone with a job you didn't know existed, and ask what it involves."
+   },
+   "experience": {
+    "key": "discovered_an_unusual_profession",
+    "en": "Discovered an unusual profession"
+   },
+   "tags": [
+    "work"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q03",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "A hobby I've never tried",
+    "ml": "ഇതുവരെ പരീക്ഷിക്കാത്ത ഹോബി"
+   },
+   "description": {
+    "en": "Find someone with a hobby you've never tried and ask how a beginner could start."
+   },
+   "experience": {
+    "key": "discovered_a_new_hobby",
+    "en": "Discovered a new hobby"
+   },
+   "tags": [
+    "hobbies"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q04",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "An interesting experience",
+    "ml": "രസകരമായ അനുഭവം"
+   },
+   "description": {
+    "en": "Ask someone about the most interesting experience they've had this year."
+   },
+   "experience": {
+    "key": "heard_an_interesting_experience",
+    "en": "Heard an interesting experience"
+   },
+   "tags": [
+    "story"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q05",
+   "category": "curiosity",
+   "difficulty": 1,
+   "minutes": 20,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Neighbourhood history",
+    "ml": "നാട്ടിലെ ചരിത്രം"
+   },
+   "description": {
+    "en": "Learn one fact about your neighbourhood's history from a plaque, library or local."
+   },
+   "experience": {
+    "key": "learned_local_history",
+    "en": "Learned local history"
+   },
+   "tags": [
+    "history"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q06",
+   "category": "curiosity",
+   "difficulty": 1,
+   "minutes": 15,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Why that name?",
+    "ml": "തെരുവിന്റെ പേര്"
+   },
+   "description": {
+    "en": "Find out why a street or place near you has its name."
+   },
+   "experience": {
+    "key": "learned_a_place_name_s_origin",
+    "en": "Learned a place name's origin"
+   },
+   "tags": [
+    "history",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q07",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "How is it made?",
+    "ml": "എങ്ങനെ ഉണ്ടാക്കുന്നു"
+   },
+   "description": {
+    "en": "Ask a craftsperson or vendor how they make what they sell."
+   },
+   "experience": {
+    "key": "learned_how_something_is_made",
+    "en": "Learned how something is made"
+   },
+   "tags": [
+    "craft",
+    "work"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q08",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Recipe swap",
+    "ml": "പാചകക്കുറിപ്പ്"
+   },
+   "description": {
+    "en": "Learn a recipe from someone, and share one of yours."
+   },
+   "experience": {
+    "key": "learned_a_new_recipe",
+    "en": "Learned a new recipe"
+   },
+   "tags": [
+    "food"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q09",
+   "category": "curiosity",
+   "difficulty": 1,
+   "minutes": 15,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "A local legend",
+    "ml": "നാട്ടുകഥ"
+   },
+   "description": {
+    "en": "Ask someone about a local legend, myth or folk story."
+   },
+   "experience": {
+    "key": "heard_a_local_legend",
+    "en": "Heard a local legend"
+   },
+   "tags": [
+    "story",
+    "culture"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q10",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "What's that tool?",
+    "ml": "അറിയാത്ത ഉപകരണം"
+   },
+   "description": {
+    "en": "Ask a mechanic, tailor or carpenter about a tool you don't recognise."
+   },
+   "experience": {
+    "key": "learned_about_a_craft_tool",
+    "en": "Learned about a craft tool"
+   },
+   "tags": [
+    "craft",
+    "work"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q11",
+   "category": "curiosity",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Name that plant",
+    "ml": "ചെടിയുടെ പേര്"
+   },
+   "description": {
+    "en": "Learn the name of a plant you see often."
+   },
+   "experience": {
+    "key": "learned_a_plant_s_name",
+    "en": "Learned a plant's name"
+   },
+   "tags": [
+    "nature"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q12",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 30,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Old photographs",
+    "ml": "പഴയ ചിത്രങ്ങൾ"
+   },
+   "description": {
+    "en": "Find old photographs of your area at a library, museum or shop wall."
+   },
+   "experience": {
+    "key": "saw_my_area_in_old_photos",
+    "en": "Saw my area in old photos"
+   },
+   "tags": [
+    "history",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q13",
+   "category": "curiosity",
+   "difficulty": 3,
+   "minutes": 20,
+   "xp": 70,
+   "comfortLevel": 4,
+   "title": {
+    "en": "First lesson",
+    "ml": "ഒരു കഴിവിന്റെ ആദ്യപാഠം"
+   },
+   "description": {
+    "en": "Ask someone to show you the basics of something: a knot, a chord, a stitch."
+   },
+   "experience": {
+    "key": "got_a_first_lesson_in_a_new_skill",
+    "en": "Got a first lesson in a new skill"
+   },
+   "tags": [
+    "learning",
+    "hobbies"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q14",
+   "category": "curiosity",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Favourite place memory",
+    "ml": "ഇഷ്ടസ്ഥലത്തെ ഓർമ്മ"
+   },
+   "description": {
+    "en": "Ask someone about a memory from their favourite place in town."
+   },
+   "experience": {
+    "key": "heard_a_place_memory",
+    "en": "Heard a place memory"
+   },
+   "tags": [
+    "story",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q15",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Ask the librarian",
+    "ml": "ലൈബ്രേറിയനോട് ചോദിക്കൂ"
+   },
+   "description": {
+    "en": "Ask a librarian for a hidden gem in their collection."
+   },
+   "experience": {
+    "key": "got_a_librarian_s_hidden_gem",
+    "en": "Got a librarian's hidden gem"
+   },
+   "tags": [
+    "books",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q16",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Hello in a new language",
+    "ml": "പുതിയ ഭാഷയിൽ ഒരു ആശംസ"
+   },
+   "description": {
+    "en": "Learn how to say hello and thank you in a language someone nearby speaks."
+   },
+   "experience": {
+    "key": "learned_a_greeting_in_a_new_language",
+    "en": "Learned a greeting in a new language"
+   },
+   "tags": [
+    "language"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q17",
+   "category": "curiosity",
+   "difficulty": 1,
+   "minutes": 10,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Seasonal fruit",
+    "ml": "നാടൻ പഴം"
+   },
+   "description": {
+    "en": "Try a seasonal fruit and ask the seller about it."
+   },
+   "experience": {
+    "key": "tried_a_seasonal_fruit",
+    "en": "Tried a seasonal fruit"
+   },
+   "tags": [
+    "food",
+    "nature"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q18",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "A day in their job",
+    "ml": "ജോലിയുടെ ഒരു ദിവസം"
+   },
+   "description": {
+    "en": "Ask someone what a typical day in their job looks like."
+   },
+   "experience": {
+    "key": "learned_about_someone_s_workday",
+    "en": "Learned about someone's workday"
+   },
+   "tags": [
+    "work"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q19",
+   "category": "curiosity",
+   "difficulty": 3,
+   "minutes": 25,
+   "xp": 70,
+   "comfortLevel": 4,
+   "title": {
+    "en": "Oral history",
+    "ml": "വാമൊഴി ചരിത്രം"
+   },
+   "description": {
+    "en": "Hear a story from someone about a big moment in your town's past."
+   },
+   "experience": {
+    "key": "collected_an_oral_history",
+    "en": "Collected an oral history"
+   },
+   "tags": [
+    "story",
+    "history"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q20",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 15,
+   "xp": 40,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Science around you",
+    "ml": "ചുറ്റുമുള്ള ശാസ്ത്രം"
+   },
+   "description": {
+    "en": "Find something in public you can't explain, then find out how it works."
+   },
+   "experience": {
+    "key": "solved_an_everyday_mystery",
+    "en": "Solved an everyday mystery"
+   },
+   "tags": [
+    "science"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q21",
+   "category": "curiosity",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "The shortcut",
+    "ml": "എളുപ്പവഴി"
+   },
+   "description": {
+    "en": "Ask a local about a shortcut or a better way to get somewhere."
+   },
+   "experience": {
+    "key": "learned_a_local_shortcut",
+    "en": "Learned a local shortcut"
+   },
+   "tags": [
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "q22",
+   "category": "curiosity",
+   "difficulty": 2,
+   "minutes": 30,
+   "xp": 40,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Traditional craft",
+    "ml": "പരമ്പരാഗത കരകൗശലം"
+   },
+   "description": {
+    "en": "Find a traditional craft being practised and learn one thing about it."
+   },
+   "experience": {
+    "key": "learned_about_a_traditional_craft",
+    "en": "Learned about a traditional craft"
+   },
+   "tags": [
+    "craft",
+    "culture"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s01",
+   "category": "courage",
+   "difficulty": 1,
+   "minutes": 2,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Say hello",
+    "ml": "ഹലോ പറയൂ"
+   },
+   "description": {
+    "en": "Say hello or good morning to someone new."
+   },
+   "experience": {
+    "key": "said_hello_to_someone_new",
+    "en": "Said hello to someone new"
+   },
+   "tags": [
+    "greeting"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s02",
+   "category": "courage",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Three smiles",
+    "ml": "പുഞ്ചിരിക്കൂ"
+   },
+   "description": {
+    "en": "Make friendly eye contact and smile at three people."
+   },
+   "experience": {
+    "key": "shared_smiles_with_strangers",
+    "en": "Shared smiles with strangers"
+   },
+   "tags": [
+    "greeting"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s03",
+   "category": "courage",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 1,
+   "title": {
+    "en": "Order with a chat",
+    "ml": "ഓർഡറിനൊപ്പം ഒരു വാക്ക്"
+   },
+   "description": {
+    "en": "When you buy something, ask the person how their day is going."
+   },
+   "experience": {
+    "key": "chatted_while_ordering",
+    "en": "Chatted while ordering"
+   },
+   "tags": [
+    "greeting"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s04",
+   "category": "courage",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Ask for directions",
+    "ml": "വഴി ചോദിക്കൂ"
+   },
+   "description": {
+    "en": "Ask someone for directions, even if you roughly know the way."
+   },
+   "experience": {
+    "key": "asked_a_stranger_for_directions",
+    "en": "Asked a stranger for directions"
+   },
+   "tags": [
+    "question"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s05",
+   "category": "courage",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "A simple question",
+    "ml": "ലളിതമായൊരു ചോദ്യം"
+   },
+   "description": {
+    "en": "Ask someone a simple question, like a recommendation."
+   },
+   "experience": {
+    "key": "asked_a_stranger_a_question",
+    "en": "Asked a stranger a question"
+   },
+   "tags": [
+    "question"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s06",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Shop recommendation",
+    "ml": "കടയിൽ ഒരു നിർദ്ദേശം"
+   },
+   "description": {
+    "en": "Ask a shop assistant or fellow shopper for their recommendation."
+   },
+   "experience": {
+    "key": "got_a_recommendation_in_a_shop",
+    "en": "Got a recommendation in a shop"
+   },
+   "tags": [
+    "question"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s07",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 5,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Two-minute chat",
+    "ml": "രണ്ട് മിനിറ്റ് സംസാരം"
+   },
+   "description": {
+    "en": "Have a two-minute conversation with someone new."
+   },
+   "experience": {
+    "key": "had_a_short_chat_with_a_stranger",
+    "en": "Had a short chat with a stranger"
+   },
+   "tags": [
+    "conversation"
+   ],
+   "prompts": [
+    {
+     "en": "Use an opener from the Conversation Companion."
+    }
+   ],
+   "safety": null
+  },
+  {
+   "id": "s08",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Five-minute conversation",
+    "ml": "അഞ്ച് മിനിറ്റ് സംസാരം"
+   },
+   "description": {
+    "en": "Have a five-minute conversation with someone new."
+   },
+   "experience": {
+    "key": "had_a_five_minute_conversation",
+    "en": "Had a five-minute conversation"
+   },
+   "tags": [
+    "conversation"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s09",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 5,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Compliment and follow-up",
+    "ml": "അഭിനന്ദനവും ഒരു ചോദ്യവും"
+   },
+   "description": {
+    "en": "Give a genuine compliment, then ask a follow-up question about it."
+   },
+   "experience": {
+    "key": "turned_a_compliment_into_a_chat",
+    "en": "Turned a compliment into a chat"
+   },
+   "tags": [
+    "conversation"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s10",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 3,
+   "title": {
+    "en": "Introduce yourself",
+    "ml": "സ്വയം പരിചയപ്പെടുത്തൂ"
+   },
+   "description": {
+    "en": "Introduce yourself to someone at a public event."
+   },
+   "experience": {
+    "key": "introduced_myself_at_an_event",
+    "en": "Introduced myself at an event"
+   },
+   "tags": [
+    "conversation",
+    "group"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Public events only."
+   }
+  },
+  {
+   "id": "s11",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 4,
+   "title": {
+    "en": "Common ground",
+    "ml": "പൊതുവായൊരു കാര്യം"
+   },
+   "description": {
+    "en": "Find one thing you have in common with someone new."
+   },
+   "experience": {
+    "key": "found_common_ground_with_a_stranger",
+    "en": "Found common ground with a stranger"
+   },
+   "tags": [
+    "connection"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s12",
+   "category": "courage",
+   "difficulty": 3,
+   "minutes": 20,
+   "xp": 70,
+   "comfortLevel": 4,
+   "title": {
+    "en": "Three things in common",
+    "ml": "മൂന്ന് പൊതുവായ കാര്യങ്ങൾ"
+   },
+   "description": {
+    "en": "Find three things you have in common with someone new."
+   },
+   "experience": {
+    "key": "found_three_shared_interests",
+    "en": "Found three shared interests"
+   },
+   "tags": [
+    "connection"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s13",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 10,
+   "xp": 40,
+   "comfortLevel": 4,
+   "title": {
+    "en": "Ask an opinion",
+    "ml": "അഭിപ്രായം ചോദിക്കൂ"
+   },
+   "description": {
+    "en": "At a bookshop, gallery or event, ask someone what they think of something."
+   },
+   "experience": {
+    "key": "swapped_opinions_with_a_stranger",
+    "en": "Swapped opinions with a stranger"
+   },
+   "tags": [
+    "conversation"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s14",
+   "category": "courage",
+   "difficulty": 3,
+   "minutes": 60,
+   "xp": 70,
+   "comfortLevel": 5,
+   "title": {
+    "en": "Join a group activity",
+    "ml": "ഒരു ഗ്രൂപ്പ് പ്രവർത്തനത്തിൽ ചേരൂ"
+   },
+   "description": {
+    "en": "Join a public group activity: a pickup game, community run or workshop."
+   },
+   "experience": {
+    "key": "joined_a_group_activity",
+    "en": "Joined a group activity"
+   },
+   "tags": [
+    "group"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Choose organised, public activities."
+   }
+  },
+  {
+   "id": "s15",
+   "category": "courage",
+   "difficulty": 3,
+   "minutes": 90,
+   "xp": 70,
+   "comfortLevel": 5,
+   "title": {
+    "en": "Attend a meetup",
+    "ml": "ഒരു മീറ്റപ്പിൽ പങ്കെടുക്കൂ"
+   },
+   "description": {
+    "en": "Attend a public meetup about something you're interested in."
+   },
+   "experience": {
+    "key": "attended_a_meetup",
+    "en": "Attended a meetup"
+   },
+   "tags": [
+    "group"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Meet in public venues. Arrange your own transport home."
+   }
+  },
+  {
+   "id": "s16",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 60,
+   "xp": 40,
+   "comfortLevel": 5,
+   "title": {
+    "en": "Taster class",
+    "ml": "ഒരു ക്ലാസ് പരീക്ഷിക്കൂ"
+   },
+   "description": {
+    "en": "Attend a free or trial class: dance, yoga, art, music."
+   },
+   "experience": {
+    "key": "tried_a_taster_class",
+    "en": "Tried a taster class"
+   },
+   "tags": [
+    "group",
+    "learning"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s17",
+   "category": "courage",
+   "difficulty": 3,
+   "minutes": 15,
+   "xp": 70,
+   "comfortLevel": 6,
+   "title": {
+    "en": "The second conversation",
+    "ml": "രണ്ടാമത്തെ സംസാരം"
+   },
+   "description": {
+    "en": "Talk again with someone you've met before, and remember something they told you."
+   },
+   "experience": {
+    "key": "had_a_second_conversation",
+    "en": "Had a second conversation"
+   },
+   "tags": [
+    "connection"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s18",
+   "category": "courage",
+   "difficulty": 3,
+   "minutes": 30,
+   "xp": 70,
+   "comfortLevel": 6,
+   "title": {
+    "en": "Suggest a plan",
+    "ml": "ഒരു പ്ലാൻ നിർദ്ദേശിക്കൂ"
+   },
+   "description": {
+    "en": "Invite someone you've connected with to a public activity."
+   },
+   "experience": {
+    "key": "invited_someone_to_an_activity",
+    "en": "Invited someone to an activity"
+   },
+   "tags": [
+    "connection"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Suggest public places. It's fine if they say no."
+   }
+  },
+  {
+   "id": "s19",
+   "category": "courage",
+   "difficulty": 3,
+   "minutes": 60,
+   "xp": 70,
+   "comfortLevel": 6,
+   "title": {
+    "en": "Become a regular",
+    "ml": "സ്ഥിരം സന്ദർശകൻ"
+   },
+   "description": {
+    "en": "Visit the same café, library or club three times and greet people by name."
+   },
+   "experience": {
+    "key": "became_a_regular_somewhere",
+    "en": "Became a regular somewhere"
+   },
+   "tags": [
+    "connection",
+    "community",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s20",
+   "category": "courage",
+   "difficulty": 2,
+   "minutes": 30,
+   "xp": 40,
+   "comfortLevel": 4,
+   "title": {
+    "en": "Can I join?",
+    "ml": "കളിയിൽ ചേരട്ടെ?"
+   },
+   "description": {
+    "en": "Ask to join a casual public game: chess in the park, football, carrom."
+   },
+   "experience": {
+    "key": "joined_a_game_with_strangers",
+    "en": "Joined a game with strangers"
+   },
+   "tags": [
+    "group"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s21",
+   "category": "courage",
+   "difficulty": 1,
+   "minutes": 5,
+   "xp": 20,
+   "comfortLevel": 2,
+   "title": {
+    "en": "Photo please?",
+    "ml": "ഒരു ഫോട്ടോ എടുക്കാമോ?"
+   },
+   "description": {
+    "en": "Ask someone to take a photo of you at a landmark."
+   },
+   "experience": {
+    "key": "asked_a_stranger_for_a_photo",
+    "en": "Asked a stranger for a photo"
+   },
+   "tags": [
+    "question",
+    "place"
+   ],
+   "prompts": [],
+   "safety": null
+  },
+  {
+   "id": "s22",
+   "category": "courage",
+   "difficulty": 3,
+   "minutes": 120,
+   "xp": 70,
+   "comfortLevel": 6,
+   "title": {
+    "en": "Host a mini meetup",
+    "ml": "ചെറിയൊരു ഒത്തുചേരൽ"
+   },
+   "description": {
+    "en": "Organise a small public meetup with friends and friends-of-friends."
+   },
+   "experience": {
+    "key": "hosted_a_mini_meetup",
+    "en": "Hosted a mini meetup"
+   },
+   "tags": [
+    "group",
+    "connection"
+   ],
+   "prompts": [],
+   "safety": {
+    "en": "Pick a public venue and share the plan with someone you trust."
+   }
+  }
+ ]
+}

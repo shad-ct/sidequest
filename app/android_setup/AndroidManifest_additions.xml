@@ -1,0 +1,14 @@
+<!--
+  After running `flutter create . --platforms=android,ios` inside app/, add these to
+  android/app/src/main/AndroidManifest.xml (inside <manifest>, above <application>).
+  NOTE: no ACCESS_BACKGROUND_LOCATION. SIDEQUEST never tracks location in the background.
+-->
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+<!--
+  For local development against http://10.0.2.2:4000 (plain HTTP), add to the <application> tag:
+      android:usesCleartextTraffic="true"
+  Remove it for production builds and use HTTPS.
+-->

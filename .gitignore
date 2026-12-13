@@ -1,0 +1,15 @@
+# Node
+backend/node_modules/
+backend/dist/
+backend/.env
+# Flutter
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/**/*.g.dart
+app/android/local.properties
+app/android/key.properties
+*.jks
+# OS
+.DS_Store
